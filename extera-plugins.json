@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Sayhek Plugins",
+  "description": "Plugins for AyuGram and exteraGram.",
+  "author": "@sayhek",
+  "homepage": "https://github.com/zefut-creator/ReactionHunterGpt",
+  "plugins": [
+    {
+      "id": "reaction_hunter",
+      "name": "Reaction Hunter",
+      "description": "Automatically reacts to trigger messages from a selected user in selected chats.",
+      "author": "@sayhek",
+      "version": "1.0.0",
+      "icon": "exteraPlugins/1",
+      "app_version": ">=12.5.1",
+      "sdk_version": ">=1.4.4.3",
+      "category": [
+        "chats",
+        "tools"
+      ],
+      "file": "plugins/reaction_hunter/reaction_hunter.plugin",
+      "sha256": "470daeb4ad2d4f7becb277620e61c3ea9570c3370297909b9a2f1157ea695de2",
+      "size": 7575,
+      "updated_at": "2026-12-06T00:00:00Z"
+    }
+  ]
+}
