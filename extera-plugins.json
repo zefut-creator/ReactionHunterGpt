@@ -13,14 +13,14 @@
       "version": "1.0.0",
       "icon": "exteraPlugins/1",
       "app_version": ">=12.5.1",
-      "sdk_version": ">=1.4.4.3",
+      "sdk_version": ">=1.4.5.0",
       "category": [
         "chats",
         "tools"
       ],
       "file": "plugins/reaction_hunter/reaction_hunter.plugin",
-      "sha256": "470daeb4ad2d4f7becb277620e61c3ea9570c3370297909b9a2f1157ea695de2",
-      "size": 7575,
+      "sha256": "a0c90a3b1462bf794c01028d9739a86fc032f850c86cd6a1f0dc24df45a18ea2",
+      "size": 18729,
       "updated_at": "2026-12-06T00:00:00Z"
     }
   ]
